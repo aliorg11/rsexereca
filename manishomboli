@@ -940,5 +940,11 @@
     "key": "rayzen",
     "expirydate": "09-09-2999",
     "Allowoffline": true
+  },
+  {
+    "device_id": "a98a7a269d89651c",
+    "key": "Auraxw",
+    "expirydate": "09-09-2999",
+    "Allowoffline": true
   }
 ]
